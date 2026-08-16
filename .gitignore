@@ -1,0 +1,161 @@
+# =============================================================
+#  .gitignore — Python / AI / ML Project
+# =============================================================
+
+# ---------------------------------------------------------------
+# 🔐 Secrets & Environment Variables  ← NEVER push these
+# ---------------------------------------------------------------
+.env
+.env.*
+.env.local
+.env.production
+.env.development
+*.pem
+*.key
+secrets.json
+config/secrets.yaml
+
+# ---------------------------------------------------------------
+# 🐍 Python
+# ---------------------------------------------------------------
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyo
+*.pyd
+*.so
+*.egg
+*.egg-info/
+dist/
+build/
+eggs/
+parts/
+var/
+sdist/
+develop-eggs/
+.installed.cfg
+lib/
+lib64/
+MANIFEST
+
+# ---------------------------------------------------------------
+# 📦 Virtual Environments
+# ---------------------------------------------------------------
+venv/
+.venv/
+env/
+ENV/
+env.bak/
+venv.bak/
+.virtualenv/
+
+# ---------------------------------------------------------------
+# 🧪 Testing & Coverage
+# ---------------------------------------------------------------
+.pytest_cache/
+.tox/
+.nox/
+htmlcov/
+.coverage
+.coverage.*
+coverage.xml
+*.cover
+*.py,cover
+nosetests.xml
+test-results/
+
+# ---------------------------------------------------------------
+# 📓 Jupyter Notebooks
+# ---------------------------------------------------------------
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# ---------------------------------------------------------------
+# 🤖 AI / ML Artifacts
+# ---------------------------------------------------------------
+# Model weights & checkpoints
+*.pt
+*.pth
+*.ckpt
+*.h5
+*.hdf5
+*.pb
+*.onnx
+*.safetensors
+models/
+checkpoints/
+
+# Datasets & large data files
+data/raw/
+data/processed/
+*.csv
+*.tsv
+*.parquet
+*.feather
+*.pkl
+*.pickle
+*.npy
+*.npz
+
+# Experiment tracking
+mlruns/
+wandb/
+runs/
+logs/
+*.log
+outputs/
+
+# ---------------------------------------------------------------
+# 🗂️ IDEs & Editors
+# ---------------------------------------------------------------
+# VS Code
+.vscode/
+*.code-workspace
+
+# PyCharm / JetBrains
+.idea/
+*.iml
+*.iws
+*.ipr
+
+# Sublime Text
+*.sublime-project
+*.sublime-workspace
+
+# ---------------------------------------------------------------
+# 💻 OS Generated Files
+# ---------------------------------------------------------------
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+.Spotlight-V100
+.Trashes
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+*.lnk
+
+# Linux
+*~
+
+# ---------------------------------------------------------------
+# 📁 Miscellaneous
+# ---------------------------------------------------------------
+*.bak
+*.swp
+*.tmp
+*.temp
+*.orig
+*.rej
+.cache/
+.mypy_cache/
+.dmypy.json
+dmypy.json
+.ruff_cache/
+.hypothesis/
+profile_output/
